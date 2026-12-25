@@ -1,0 +1,14 @@
+# Private server keys & encrypted user vault
+private/
+*.key
+vault.json
+vault.json.*
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
